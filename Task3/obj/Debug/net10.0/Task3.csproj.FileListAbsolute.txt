@@ -1,0 +1,14 @@
+/home/haidy/RiderProjects/Task3/Task3/bin/Debug/net10.0/Task3
+/home/haidy/RiderProjects/Task3/Task3/bin/Debug/net10.0/Task3.deps.json
+/home/haidy/RiderProjects/Task3/Task3/bin/Debug/net10.0/Task3.runtimeconfig.json
+/home/haidy/RiderProjects/Task3/Task3/bin/Debug/net10.0/Task3.dll
+/home/haidy/RiderProjects/Task3/Task3/bin/Debug/net10.0/Task3.pdb
+/home/haidy/RiderProjects/Task3/Task3/obj/Debug/net10.0/Task3.GeneratedMSBuildEditorConfig.editorconfig
+/home/haidy/RiderProjects/Task3/Task3/obj/Debug/net10.0/Task3.AssemblyInfoInputs.cache
+/home/haidy/RiderProjects/Task3/Task3/obj/Debug/net10.0/Task3.AssemblyInfo.cs
+/home/haidy/RiderProjects/Task3/Task3/obj/Debug/net10.0/Task3.csproj.CoreCompileInputs.cache
+/home/haidy/RiderProjects/Task3/Task3/obj/Debug/net10.0/Task3.dll
+/home/haidy/RiderProjects/Task3/Task3/obj/Debug/net10.0/refint/Task3.dll
+/home/haidy/RiderProjects/Task3/Task3/obj/Debug/net10.0/Task3.pdb
+/home/haidy/RiderProjects/Task3/Task3/obj/Debug/net10.0/Task3.genruntimeconfig.cache
+/home/haidy/RiderProjects/Task3/Task3/obj/Debug/net10.0/ref/Task3.dll
